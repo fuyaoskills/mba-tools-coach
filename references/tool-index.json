@@ -1,0 +1,1916 @@
+{
+  "schema_version": 1,
+  "source": {
+    "title": "最全的理论工具：100个工具1000多页",
+    "pdf_path": "assets/source.pdf",
+    "page_count": 1862,
+    "outline_entries": 2267,
+    "generated_from": "PDF outline level-1 categories and level-2 tool entries",
+    "generated_date": "2026-05-20"
+  },
+  "categories": [
+    {
+      "order": 1,
+      "name": "战略组织工具",
+      "intent": "strategy, organization design, competitive position, growth choices",
+      "tool_count": 20
+    },
+    {
+      "order": 2,
+      "name": "营销服务工具",
+      "intent": "market segmentation, positioning, growth, customer and service strategy",
+      "tool_count": 15
+    },
+    {
+      "order": 3,
+      "name": "人力资源工具",
+      "intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "tool_count": 15
+    },
+    {
+      "order": 4,
+      "name": "质量生产工具",
+      "intent": "operations, quality, lean production, process improvement and root-cause work",
+      "tool_count": 20
+    },
+    {
+      "order": 5,
+      "name": "财务管理工具",
+      "intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "tool_count": 10
+    },
+    {
+      "order": 6,
+      "name": "项目物流工具",
+      "intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "tool_count": 10
+    },
+    {
+      "order": 7,
+      "name": "决策思维工具",
+      "intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "tool_count": 10
+    }
+  ],
+  "tools": [
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "SWOT分析：战略规划的经典分析工具",
+      "name": "SWOT分析",
+      "description": "战略规划的经典分析工具",
+      "start_page": 6,
+      "id": "mba-tool-001",
+      "order": 1,
+      "end_page": 35,
+      "aliases": [
+        "SWOT分析",
+        "SWOT分析：战略规划的经典分析工具",
+        "SWOT",
+        "TOWS"
+      ],
+      "short_use_case": "战略规划的经典分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "PEST分析：组织外部宏观环境分析工具",
+      "name": "PEST分析",
+      "description": "组织外部宏观环境分析工具",
+      "start_page": 36,
+      "id": "mba-tool-002",
+      "order": 2,
+      "end_page": 56,
+      "aliases": [
+        "PEST分析",
+        "PEST分析：组织外部宏观环境分析工具",
+        "PEST",
+        "PESTEL",
+        "STEEP"
+      ],
+      "short_use_case": "组织外部宏观环境分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "BCG矩阵法：制定公司层战略最流行的工具",
+      "name": "BCG矩阵法",
+      "description": "制定公司层战略最流行的工具",
+      "start_page": 57,
+      "id": "mba-tool-003",
+      "order": 3,
+      "end_page": 83,
+      "aliases": [
+        "BCG矩阵法",
+        "BCG矩阵法：制定公司层战略最流行的工具",
+        "BCG",
+        "BCG matrix",
+        "growth share matrix"
+      ],
+      "short_use_case": "制定公司层战略最流行的工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "GE矩阵：企业決定发展战略的分析工具",
+      "name": "GE矩阵",
+      "description": "企业決定发展战略的分析工具",
+      "start_page": 84,
+      "id": "mba-tool-004",
+      "order": 4,
+      "end_page": 103,
+      "aliases": [
+        "GE矩阵",
+        "GE矩阵：企业決定发展战略的分析工具",
+        "GE",
+        "GE matrix",
+        "GE McKinsey matrix"
+      ],
+      "short_use_case": "企业決定发展战略的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "定向政策矩阵：战略业务组合计划分析工具",
+      "name": "定向政策矩阵",
+      "description": "战略业务组合计划分析工具",
+      "start_page": 104,
+      "id": "mba-tool-005",
+      "order": 5,
+      "end_page": 117,
+      "aliases": [
+        "定向政策矩阵",
+        "定向政策矩阵：战略业务组合计划分析工具"
+      ],
+      "short_use_case": "战略业务组合计划分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "IE矩阵：标识企业分布地位的分析工具",
+      "name": "IE矩阵",
+      "description": "标识企业分布地位的分析工具",
+      "start_page": 118,
+      "id": "mba-tool-006",
+      "order": 6,
+      "end_page": 128,
+      "aliases": [
+        "IE矩阵",
+        "IE矩阵：标识企业分布地位的分析工具",
+        "IE",
+        "IE matrix",
+        "internal external matrix"
+      ],
+      "short_use_case": "标识企业分布地位的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "竞争态势矩阵：企业战略制定提供竞争优势的分析工具",
+      "name": "竞争态势矩阵",
+      "description": "企业战略制定提供竞争优势的分析工具",
+      "start_page": 129,
+      "id": "mba-tool-007",
+      "order": 7,
+      "end_page": 134,
+      "aliases": [
+        "竞争态势矩阵",
+        "竞争态势矩阵：企业战略制定提供竞争优势的分析工具",
+        "CPM",
+        "competitive profile matrix"
+      ],
+      "short_use_case": "企业战略制定提供竞争优势的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "麦肯锡三层面分析：企业设计战略规划、开拓增长的有效工具",
+      "name": "麦肯锡三层面分析",
+      "description": "企业设计战略规划、开拓增长的有效工具",
+      "start_page": 135,
+      "id": "mba-tool-008",
+      "order": 8,
+      "end_page": 151,
+      "aliases": [
+        "麦肯锡三层面分析",
+        "麦肯锡三层面分析：企业设计战略规划、开拓增长的有效工具",
+        "McKinsey three horizons",
+        "three horizons"
+      ],
+      "short_use_case": "企业设计战略规划、开拓增长的有效工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "波特五力分析：行业竞争战略最流行的分析工具",
+      "name": "波特五力分析",
+      "description": "行业竞争战略最流行的分析工具",
+      "start_page": 152,
+      "id": "mba-tool-009",
+      "order": 9,
+      "end_page": 184,
+      "aliases": [
+        "波特五力分析",
+        "波特五力分析：行业竞争战略最流行的分析工具",
+        "Porter five forces",
+        "five forces"
+      ],
+      "short_use_case": "行业竞争战略最流行的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "战略集团分析法：行业内企业竞争格局分析工具",
+      "name": "战略集团分析法",
+      "description": "行业内企业竞争格局分析工具",
+      "start_page": 185,
+      "id": "mba-tool-010",
+      "order": 10,
+      "end_page": 201,
+      "aliases": [
+        "战略集团分析法",
+        "战略集团分析法：行业内企业竞争格局分析工具",
+        "strategic group analysis"
+      ],
+      "short_use_case": "行业内企业竞争格局分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "战略钟模型：企业竞争战略选择分析工具",
+      "name": "战略钟模型",
+      "description": "企业竞争战略选择分析工具",
+      "start_page": 202,
+      "id": "mba-tool-011",
+      "order": 11,
+      "end_page": 211,
+      "aliases": [
+        "战略钟模型",
+        "战略钟模型：企业竞争战略选择分析工具",
+        "strategy clock",
+        "Bowman strategy clock"
+      ],
+      "short_use_case": "企业竞争战略选择分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "核心竞争力分析：分析企业有效竞争和成长的重要工具",
+      "name": "核心竞争力分析",
+      "description": "分析企业有效竞争和成长的重要工具",
+      "start_page": 212,
+      "id": "mba-tool-012",
+      "order": 12,
+      "end_page": 239,
+      "aliases": [
+        "核心竞争力分析",
+        "核心竞争力分析：分析企业有效竞争和成长的重要工具",
+        "core competence"
+      ],
+      "short_use_case": "分析企业有效竞争和成长的重要工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "波特价值链分析模型：寻求确定企业竞争优势的分析工具",
+      "name": "波特价值链分析模型",
+      "description": "寻求确定企业竞争优势的分析工具",
+      "start_page": 240,
+      "id": "mba-tool-013",
+      "order": 13,
+      "end_page": 261,
+      "aliases": [
+        "波特价值链分析模型",
+        "波特价值链分析模型：寻求确定企业竞争优势的分析工具",
+        "Porter value chain",
+        "value chain"
+      ],
+      "short_use_case": "寻求确定企业竞争优势的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "利益相关者分析：战略制定和战略评价分析工具",
+      "name": "利益相关者分析",
+      "description": "战略制定和战略评价分析工具",
+      "start_page": 262,
+      "id": "mba-tool-014",
+      "order": 14,
+      "end_page": 275,
+      "aliases": [
+        "利益相关者分析",
+        "利益相关者分析：战略制定和战略评价分析工具",
+        "stakeholder analysis"
+      ],
+      "short_use_case": "战略制定和战略评价分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "PIMS分析法：有效的战略评价分析工具",
+      "name": "PIMS分析法",
+      "description": "有效的战略评价分析工具",
+      "start_page": 276,
+      "id": "mba-tool-015",
+      "order": 15,
+      "end_page": 290,
+      "aliases": [
+        "PIMS分析法",
+        "PIMS分析法：有效的战略评价分析工具",
+        "PIMS"
+      ],
+      "short_use_case": "有效的战略评价分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "SPACE矩阵：企业外部环境及战略组合分析工具",
+      "name": "SPACE矩阵",
+      "description": "企业外部环境及战略组合分析工具",
+      "start_page": 291,
+      "id": "mba-tool-016",
+      "order": 16,
+      "end_page": 307,
+      "aliases": [
+        "SPACE矩阵",
+        "SPACE矩阵：企业外部环境及战略组合分析工具",
+        "SPACE",
+        "SPACE matrix"
+      ],
+      "short_use_case": "企业外部环境及战略组合分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "QSPM矩阵：战略决策阶段重要分析工具",
+      "name": "QSPM矩阵",
+      "description": "战略决策阶段重要分析工具",
+      "start_page": 308,
+      "id": "mba-tool-017",
+      "order": 17,
+      "end_page": 319,
+      "aliases": [
+        "QSPM矩阵",
+        "QSPM矩阵：战略决策阶段重要分析工具",
+        "QSPM"
+      ],
+      "short_use_case": "战略决策阶段重要分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "三四规则矩阵：成熟市场中企业竞争地位分析工具",
+      "name": "三四规则矩阵",
+      "description": "成熟市场中企业竞争地位分析工具",
+      "start_page": 320,
+      "id": "mba-tool-018",
+      "order": 18,
+      "end_page": 331,
+      "aliases": [
+        "三四规则矩阵",
+        "三四规则矩阵：成熟市场中企业竞争地位分析工具",
+        "rule of three and four"
+      ],
+      "short_use_case": "成熟市场中企业竞争地位分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "7S模型：组织绩效与战略适应的分析工具",
+      "name": "7S模型",
+      "description": "组织绩效与战略适应的分析工具",
+      "start_page": 332,
+      "id": "mba-tool-019",
+      "order": 19,
+      "end_page": 350,
+      "aliases": [
+        "7S模型",
+        "7S模型：组织绩效与战略适应的分析工具",
+        "7S",
+        "McKinsey 7S"
+      ],
+      "short_use_case": "组织绩效与战略适应的分析工具"
+    },
+    {
+      "category": "战略组织工具",
+      "category_order": 1,
+      "category_intent": "strategy, organization design, competitive position, growth choices",
+      "title": "3C战略三角模型：经典的营销战略管理工具",
+      "name": "3C战略三角模型",
+      "description": "经典的营销战略管理工具",
+      "start_page": 351,
+      "id": "mba-tool-020",
+      "order": 20,
+      "end_page": 364,
+      "aliases": [
+        "3C战略三角模型",
+        "3C战略三角模型：经典的营销战略管理工具",
+        "3C",
+        "3C model",
+        "strategic triangle"
+      ],
+      "short_use_case": "经典的营销战略管理工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "STP分析：现代营销战略的核心分析工具",
+      "name": "STP分析",
+      "description": "现代营销战略的核心分析工具",
+      "start_page": 365,
+      "id": "mba-tool-021",
+      "order": 21,
+      "end_page": 384,
+      "aliases": [
+        "STP分析",
+        "STP分析：现代营销战略的核心分析工具",
+        "STP"
+      ],
+      "short_use_case": "现代营销战略的核心分析工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "4Ps营销组合模型：制定市场战略最经典的营销理论工具",
+      "name": "4Ps营销组合模型",
+      "description": "制定市场战略最经典的营销理论工具",
+      "start_page": 385,
+      "id": "mba-tool-022",
+      "order": 22,
+      "end_page": 406,
+      "aliases": [
+        "4Ps营销组合模型",
+        "4Ps营销组合模型：制定市场战略最经典的营销理论工具",
+        "4Ps",
+        "marketing mix"
+      ],
+      "short_use_case": "制定市场战略最经典的营销理论工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "产品生命周期模型：描述产品和市场运作方法的有力工具",
+      "name": "产品生命周期模型",
+      "description": "描述产品和市场运作方法的有力工具",
+      "start_page": 407,
+      "id": "mba-tool-023",
+      "order": 23,
+      "end_page": 433,
+      "aliases": [
+        "产品生命周期模型",
+        "产品生命周期模型：描述产品和市场运作方法的有力工具",
+        "product life cycle",
+        "PLC"
+      ],
+      "short_use_case": "描述产品和市场运作方法的有力工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "安索夫矩阵：应用最广泛的营销分析工具之一",
+      "name": "安索夫矩阵",
+      "description": "应用最广泛的营销分析工具之一",
+      "start_page": 434,
+      "id": "mba-tool-024",
+      "order": 24,
+      "end_page": 447,
+      "aliases": [
+        "安索夫矩阵",
+        "安索夫矩阵：应用最广泛的营销分析工具之一",
+        "Ansoff matrix"
+      ],
+      "short_use_case": "应用最广泛的营销分析工具之一"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "服务质量差距模型：服务质量简单有效的分析工具",
+      "name": "服务质量差距模型",
+      "description": "服务质量简单有效的分析工具",
+      "start_page": 448,
+      "id": "mba-tool-025",
+      "order": 25,
+      "end_page": 468,
+      "aliases": [
+        "服务质量差距模型",
+        "服务质量差距模型：服务质量简单有效的分析工具",
+        "SERVQUAL",
+        "service quality gap model"
+      ],
+      "short_use_case": "服务质量简单有效的分析工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "推销方格理论：直观有效的销售分析工具",
+      "name": "推销方格理论",
+      "description": "直观有效的销售分析工具",
+      "start_page": 469,
+      "id": "mba-tool-026",
+      "order": 26,
+      "end_page": 482,
+      "aliases": [
+        "推销方格理论",
+        "推销方格理论：直观有效的销售分析工具",
+        "sales grid"
+      ],
+      "short_use_case": "直观有效的销售分析工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "哈夫模型：最有效的计算商圈的分析工具之一",
+      "name": "哈夫模型",
+      "description": "最有效的计算商圈的分析工具之一",
+      "start_page": 483,
+      "id": "mba-tool-027",
+      "order": 27,
+      "end_page": 494,
+      "aliases": [
+        "哈夫模型",
+        "哈夫模型：最有效的计算商圈的分析工具之一",
+        "Huff model"
+      ],
+      "short_use_case": "最有效的计算商圈的分析工具之一"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "服务金三角：服务组织管理的基石",
+      "name": "服务金三角",
+      "description": "服务组织管理的基石",
+      "start_page": 495,
+      "id": "mba-tool-028",
+      "order": 28,
+      "end_page": 506,
+      "aliases": [
+        "服务金三角",
+        "服务金三角：服务组织管理的基石",
+        "service triangle"
+      ],
+      "short_use_case": "服务组织管理的基石"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "CS战略：企业提高市场占有率的有力工具",
+      "name": "CS战略",
+      "description": "企业提高市场占有率的有力工具",
+      "start_page": 507,
+      "id": "mba-tool-029",
+      "order": 29,
+      "end_page": 543,
+      "aliases": [
+        "CS战略",
+        "CS战略：企业提高市场占有率的有力工具",
+        "CS",
+        "customer satisfaction strategy",
+        "CS strategy"
+      ],
+      "short_use_case": "企业提高市场占有率的有力工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "SPIN销售法：系统化挖掘客户需求的销售工具",
+      "name": "SPIN销售法",
+      "description": "系统化挖掘客户需求的销售工具",
+      "start_page": 544,
+      "id": "mba-tool-030",
+      "order": 30,
+      "end_page": 561,
+      "aliases": [
+        "SPIN销售法",
+        "SPIN销售法：系统化挖掘客户需求的销售工具",
+        "SPIN",
+        "SPIN selling"
+      ],
+      "short_use_case": "系统化挖掘客户需求的销售工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "营销战略新三角模型：战略业务架构分析工具",
+      "name": "营销战略新三角模型",
+      "description": "战略业务架构分析工具",
+      "start_page": 562,
+      "id": "mba-tool-031",
+      "order": 31,
+      "end_page": 571,
+      "aliases": [
+        "营销战略新三角模型",
+        "营销战略新三角模型：战略业务架构分析工具",
+        "new marketing strategy triangle"
+      ],
+      "short_use_case": "战略业务架构分析工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "服务利润链：服务管理最经典、最有效的分析工具",
+      "name": "服务利润链",
+      "description": "服务管理最经典、最有效的分析工具",
+      "start_page": 572,
+      "id": "mba-tool-032",
+      "order": 32,
+      "end_page": 594,
+      "aliases": [
+        "服务利润链",
+        "服务利润链：服务管理最经典、最有效的分析工具",
+        "service profit chain"
+      ],
+      "short_use_case": "服务管理最经典、最有效的分析工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "满意镜：提高顾客满意与员工满意的工具",
+      "name": "满意镜",
+      "description": "提高顾客满意与员工满意的工具",
+      "start_page": 595,
+      "id": "mba-tool-033",
+      "order": 33,
+      "end_page": 607,
+      "aliases": [
+        "满意镜",
+        "满意镜：提高顾客满意与员工满意的工具",
+        "satisfaction mirror"
+      ],
+      "short_use_case": "提高顾客满意与员工满意的工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "顾客金字塔模型：有效的顾客细分管理工具",
+      "name": "顾客金字塔模型",
+      "description": "有效的顾客细分管理工具",
+      "start_page": 608,
+      "id": "mba-tool-034",
+      "order": 34,
+      "end_page": 627,
+      "aliases": [
+        "顾客金字塔模型",
+        "顾客金字塔模型：有效的顾客细分管理工具",
+        "customer pyramid"
+      ],
+      "short_use_case": "有效的顾客细分管理工具"
+    },
+    {
+      "category": "营销服务工具",
+      "category_order": 2,
+      "category_intent": "market segmentation, positioning, growth, customer and service strategy",
+      "title": "植田T理论：典型的竞争性理论策略工具",
+      "name": "植田T理论",
+      "description": "典型的竞争性理论策略工具",
+      "start_page": 628,
+      "id": "mba-tool-035",
+      "order": 35,
+      "end_page": 634,
+      "aliases": [
+        "植田T理论",
+        "植田T理论：典型的竞争性理论策略工具"
+      ],
+      "short_use_case": "典型的竞争性理论策略工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "平衡计分卡：最具影响力的战略绩效管理工具",
+      "name": "平衡计分卡",
+      "description": "最具影响力的战略绩效管理工具",
+      "start_page": 635,
+      "id": "mba-tool-036",
+      "order": 36,
+      "end_page": 659,
+      "aliases": [
+        "平衡计分卡",
+        "平衡计分卡：最具影响力的战略绩效管理工具",
+        "balanced scorecard",
+        "BSC"
+      ],
+      "short_use_case": "最具影响力的战略绩效管理工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "360度绩效考核：推进员工行为改变最有效的工具之一",
+      "name": "360度绩效考核",
+      "description": "推进员工行为改变最有效的工具之一",
+      "start_page": 660,
+      "id": "mba-tool-037",
+      "order": 37,
+      "end_page": 684,
+      "aliases": [
+        "360度绩效考核",
+        "360度绩效考核：推进员工行为改变最有效的工具之一",
+        "360",
+        "360 review",
+        "360 feedback"
+      ],
+      "short_use_case": "推进员工行为改变最有效的工具之一"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "KPI：国际通行的企业经营绩效成果测量和战略目标管理的工具",
+      "name": "KPI",
+      "description": "国际通行的企业经营绩效成果测量和战略目标管理的工具",
+      "start_page": 685,
+      "id": "mba-tool-038",
+      "order": 38,
+      "end_page": 705,
+      "aliases": [
+        "KPI",
+        "KPI：国际通行的企业经营绩效成果测量和战略目标管理的工具",
+        "key performance indicators"
+      ],
+      "short_use_case": "国际通行的企业经营绩效成果测量和战略目标管理的工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "3P模型：实施企业人力资源战略化管理的有效工具",
+      "name": "3P模型",
+      "description": "实施企业人力资源战略化管理的有效工具",
+      "start_page": 706,
+      "id": "mba-tool-039",
+      "order": 39,
+      "end_page": 723,
+      "aliases": [
+        "3P模型",
+        "3P模型：实施企业人力资源战略化管理的有效工具",
+        "3P",
+        "3P model"
+      ],
+      "short_use_case": "实施企业人力资源战略化管理的有效工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "职位分析问卷法：最普遍和流行的人员导向职务分析系统",
+      "name": "职位分析问卷法",
+      "description": "最普遍和流行的人员导向职务分析系统",
+      "start_page": 724,
+      "id": "mba-tool-040",
+      "order": 40,
+      "end_page": 736,
+      "aliases": [
+        "职位分析问卷法",
+        "职位分析问卷法：最普遍和流行的人员导向职务分析系统",
+        "PAQ",
+        "position analysis questionnaire"
+      ],
+      "short_use_case": "最普遍和流行的人员导向职务分析系统"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "关键事件技术：识别工作绩效的关键性因素的工作分析方法",
+      "name": "关键事件技术",
+      "description": "识别工作绩效的关键性因素的工作分析方法",
+      "start_page": 737,
+      "id": "mba-tool-041",
+      "order": 41,
+      "end_page": 752,
+      "aliases": [
+        "关键事件技术",
+        "关键事件技术：识别工作绩效的关键性因素的工作分析方法",
+        "critical incident technique"
+      ],
+      "short_use_case": "识别工作绩效的关键性因素的工作分析方法"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "贝尔宾团队角色理论：目前最权威、应用最广的团队理论",
+      "name": "贝尔宾团队角色理论",
+      "description": "目前最权威、应用最广的团队理论",
+      "start_page": 753,
+      "id": "mba-tool-042",
+      "order": 42,
+      "end_page": 769,
+      "aliases": [
+        "贝尔宾团队角色理论",
+        "贝尔宾团队角色理论：目前最权威、应用最广的团队理论",
+        "Belbin team roles"
+      ],
+      "short_use_case": "目前最权威、应用最广的团队理论"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "盖洛普Q12测评法：最经典的员工敬业度测评工具",
+      "name": "盖洛普Q12测评法",
+      "description": "最经典的员工敬业度测评工具",
+      "start_page": 770,
+      "id": "mba-tool-043",
+      "order": 43,
+      "end_page": 785,
+      "aliases": [
+        "盖洛普Q12测评法",
+        "盖洛普Q12测评法：最经典的员工敬业度测评工具",
+        "Q12",
+        "Gallup Q12"
+      ],
+      "short_use_case": "最经典的员工敬业度测评工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "绩效棱柱模型：新颖的绩效测量和管理分析工具",
+      "name": "绩效棱柱模型",
+      "description": "新颖的绩效测量和管理分析工具",
+      "start_page": 786,
+      "id": "mba-tool-044",
+      "order": 44,
+      "end_page": 798,
+      "aliases": [
+        "绩效棱柱模型",
+        "绩效棱柱模型：新颖的绩效测量和管理分析工具",
+        "performance prism"
+      ],
+      "short_use_case": "新颖的绩效测量和管理分析工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "Lifo管理系统：美国应用最广、发展最早的行为风格行为系统之一",
+      "name": "Lifo管理系统",
+      "description": "美国应用最广、发展最早的行为风格行为系统之一",
+      "start_page": 799,
+      "id": "mba-tool-045",
+      "order": 45,
+      "end_page": 809,
+      "aliases": [
+        "Lifo管理系统",
+        "Lifo管理系统：美国应用最广、发展最早的行为风格行为系统之一",
+        "Lifo",
+        "LIFO"
+      ],
+      "short_use_case": "美国应用最广、发展最早的行为风格行为系统之一"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "宽带薪酬设计：一种新的薪酬管理系统及操作流程",
+      "name": "宽带薪酬设计",
+      "description": "一种新的薪酬管理系统及操作流程",
+      "start_page": 810,
+      "id": "mba-tool-046",
+      "order": 46,
+      "end_page": 828,
+      "aliases": [
+        "宽带薪酬设计",
+        "宽带薪酬设计：一种新的薪酬管理系统及操作流程",
+        "broadband pay"
+      ],
+      "short_use_case": "一种新的薪酬管理系统及操作流程"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "霍兰德职业兴趣理论：通用的职业兴趣测验工具",
+      "name": "霍兰德职业兴趣理论",
+      "description": "通用的职业兴趣测验工具",
+      "start_page": 829,
+      "id": "mba-tool-047",
+      "order": 47,
+      "end_page": 846,
+      "aliases": [
+        "霍兰德职业兴趣理论",
+        "霍兰德职业兴趣理论：通用的职业兴趣测验工具",
+        "Holland codes",
+        "RIASEC"
+      ],
+      "short_use_case": "通用的职业兴趣测验工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "胜任素质模型：人力资源战略和组织整体战略紧密结合的重要工具",
+      "name": "胜任素质模型",
+      "description": "人力资源战略和组织整体战略紧密结合的重要工具",
+      "start_page": 847,
+      "id": "mba-tool-048",
+      "order": 48,
+      "end_page": 871,
+      "aliases": [
+        "胜任素质模型",
+        "胜任素质模型：人力资源战略和组织整体战略紧密结合的重要工具",
+        "competency model"
+      ],
+      "short_use_case": "人力资源战略和组织整体战略紧密结合的重要工具"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "职业锚：职业测评运用最广泛、最有效的工具之一",
+      "name": "职业锚",
+      "description": "职业测评运用最广泛、最有效的工具之一",
+      "start_page": 872,
+      "id": "mba-tool-049",
+      "order": 49,
+      "end_page": 893,
+      "aliases": [
+        "职业锚",
+        "职业锚：职业测评运用最广泛、最有效的工具之一",
+        "career anchor"
+      ],
+      "short_use_case": "职业测评运用最广泛、最有效的工具之一"
+    },
+    {
+      "category": "人力资源工具",
+      "category_order": 3,
+      "category_intent": "performance, roles, competency, culture, incentives, career and team diagnosis",
+      "title": "海氏工作评价系统：目前国际上最为流行、使用最为广泛的岗位评估工具",
+      "name": "海氏工作评价系统",
+      "description": "目前国际上最为流行、使用最为广泛的岗位评估工具",
+      "start_page": 894,
+      "id": "mba-tool-050",
+      "order": 50,
+      "end_page": 912,
+      "aliases": [
+        "海氏工作评价系统",
+        "海氏工作评价系统：目前国际上最为流行、使用最为广泛的岗位评估工具",
+        "Hay job evaluation"
+      ],
+      "short_use_case": "目前国际上最为流行、使用最为广泛的岗位评估工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "全面生产管理：生产改善过程中的重要工具之一",
+      "name": "全面生产管理",
+      "description": "生产改善过程中的重要工具之一",
+      "start_page": 913,
+      "id": "mba-tool-051",
+      "order": 51,
+      "end_page": 937,
+      "aliases": [
+        "全面生产管理",
+        "全面生产管理：生产改善过程中的重要工具之一",
+        "TPM",
+        "total productive maintenance"
+      ],
+      "short_use_case": "生产改善过程中的重要工具之一"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "全面质量管理：一项持续变革的有效管理体系",
+      "name": "全面质量管理",
+      "description": "一项持续变革的有效管理体系",
+      "start_page": 938,
+      "id": "mba-tool-052",
+      "order": 52,
+      "end_page": 967,
+      "aliases": [
+        "全面质量管理",
+        "全面质量管理：一项持续变革的有效管理体系",
+        "TQM",
+        "total quality management"
+      ],
+      "short_use_case": "一项持续变革的有效管理体系"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "定置管理：强化现场管理和谋求系统改善的科学管理方法",
+      "name": "定置管理",
+      "description": "强化现场管理和谋求系统改善的科学管理方法",
+      "start_page": 968,
+      "id": "mba-tool-053",
+      "order": 53,
+      "end_page": 989,
+      "aliases": [
+        "定置管理",
+        "定置管理：强化现场管理和谋求系统改善的科学管理方法",
+        "fixed-position management"
+      ],
+      "short_use_case": "强化现场管理和谋求系统改善的科学管理方法"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "5S现场管理法：现场科学管理的基础工具",
+      "name": "5S现场管理法",
+      "description": "现场科学管理的基础工具",
+      "start_page": 990,
+      "id": "mba-tool-054",
+      "order": 54,
+      "end_page": 1025,
+      "aliases": [
+        "5S现场管理法",
+        "5S现场管理法：现场科学管理的基础工具",
+        "5S"
+      ],
+      "short_use_case": "现场科学管理的基础工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "6σ：世界最先进的质量管理法",
+      "name": "6σ",
+      "description": "世界最先进的质量管理法",
+      "start_page": 1026,
+      "id": "mba-tool-055",
+      "order": 55,
+      "end_page": 1057,
+      "aliases": [
+        "6σ",
+        "6σ：世界最先进的质量管理法",
+        "Six Sigma",
+        "6 sigma"
+      ],
+      "short_use_case": "世界最先进的质量管理法"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "JIT生产方式：使生产有效进行的新型生产方式",
+      "name": "JIT生产方式",
+      "description": "使生产有效进行的新型生产方式",
+      "start_page": 1058,
+      "id": "mba-tool-056",
+      "order": 56,
+      "end_page": 1081,
+      "aliases": [
+        "JIT生产方式",
+        "JIT生产方式：使生产有效进行的新型生产方式",
+        "JIT",
+        "just in time"
+      ],
+      "short_use_case": "使生产有效进行的新型生产方式"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "QFD法：一种顾客驱动的先进质量管理应用技术",
+      "name": "QFD法",
+      "description": "一种顾客驱动的先进质量管理应用技术",
+      "start_page": 1082,
+      "id": "mba-tool-057",
+      "order": 57,
+      "end_page": 1095,
+      "aliases": [
+        "QFD法",
+        "QFD法：一种顾客驱动的先进质量管理应用技术",
+        "QFD",
+        "quality function deployment"
+      ],
+      "short_use_case": "一种顾客驱动的先进质量管理应用技术"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "田口方法：质量管理利器、企业技术创新不可或缺的工具",
+      "name": "田口方法",
+      "description": "质量管理利器、企业技术创新不可或缺的工具",
+      "start_page": 1096,
+      "id": "mba-tool-058",
+      "order": 58,
+      "end_page": 1105,
+      "aliases": [
+        "田口方法",
+        "田口方法：质量管理利器、企业技术创新不可或缺的工具",
+        "Taguchi method"
+      ],
+      "short_use_case": "质量管理利器、企业技术创新不可或缺的工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "甘特图：最常用的项目控制管理的有效工具",
+      "name": "甘特图",
+      "description": "最常用的项目控制管理的有效工具",
+      "start_page": 1106,
+      "id": "mba-tool-059",
+      "order": 59,
+      "end_page": 1114,
+      "aliases": [
+        "甘特图",
+        "甘特图：最常用的项目控制管理的有效工具",
+        "Gantt chart"
+      ],
+      "short_use_case": "最常用的项目控制管理的有效工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "OPT：改善生产管理技术的新方式",
+      "name": "OPT",
+      "description": "改善生产管理技术的新方式",
+      "start_page": 1115,
+      "id": "mba-tool-060",
+      "order": 60,
+      "end_page": 1144,
+      "aliases": [
+        "OPT",
+        "OPT：改善生产管理技术的新方式",
+        "optimized production technology"
+      ],
+      "short_use_case": "改善生产管理技术的新方式"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "PDCA循环：有效控制管理过程和工作质量的工具",
+      "name": "PDCA循环",
+      "description": "有效控制管理过程和工作质量的工具",
+      "start_page": 1145,
+      "id": "mba-tool-061",
+      "order": 61,
+      "end_page": 1159,
+      "aliases": [
+        "PDCA循环",
+        "PDCA循环：有效控制管理过程和工作质量的工具",
+        "PDCA",
+        "Deming cycle"
+      ],
+      "short_use_case": "有效控制管理过程和工作质量的工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "AUDIT法：保证产品质量的先进质量管理控制方法",
+      "name": "AUDIT法",
+      "description": "保证产品质量的先进质量管理控制方法",
+      "start_page": 1160,
+      "id": "mba-tool-062",
+      "order": 62,
+      "end_page": 1174,
+      "aliases": [
+        "AUDIT法",
+        "AUDIT法：保证产品质量的先进质量管理控制方法",
+        "AUDIT"
+      ],
+      "short_use_case": "保证产品质量的先进质量管理控制方法"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "大规模定制：21世纪最重要的、最具竞争优势的生产模式",
+      "name": "大规模定制",
+      "description": "21世纪最重要的、最具竞争优势的生产模式",
+      "start_page": 1175,
+      "id": "mba-tool-063",
+      "order": 63,
+      "end_page": 1207,
+      "aliases": [
+        "大规模定制",
+        "大规模定制：21世纪最重要的、最具竞争优势的生产模式",
+        "mass customization"
+      ],
+      "short_use_case": "21世纪最重要的、最具竞争优势的生产模式"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "朱兰三步曲：质量战略思想和管理的有力武器",
+      "name": "朱兰三步曲",
+      "description": "质量战略思想和管理的有力武器",
+      "start_page": 1208,
+      "id": "mba-tool-064",
+      "order": 64,
+      "end_page": 1220,
+      "aliases": [
+        "朱兰三步曲",
+        "朱兰三步曲：质量战略思想和管理的有力武器",
+        "Juran trilogy"
+      ],
+      "short_use_case": "质量战略思想和管理的有力武器"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "零缺陷管理法：企业质量管理方法的又一次革命",
+      "name": "零缺陷管理法",
+      "description": "企业质量管理方法的又一次革命",
+      "start_page": 1221,
+      "id": "mba-tool-065",
+      "order": 65,
+      "end_page": 1236,
+      "aliases": [
+        "零缺陷管理法",
+        "零缺陷管理法：企业质量管理方法的又一次革命",
+        "zero defects"
+      ],
+      "short_use_case": "企业质量管理方法的又一次革命"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "QC七大手法：一组对质量管理活动的数据进行客观分析的有力工具",
+      "name": "QC七大手法",
+      "description": "一组对质量管理活动的数据进行客观分析的有力工具",
+      "start_page": 1237,
+      "id": "mba-tool-066",
+      "order": 66,
+      "end_page": 1285,
+      "aliases": [
+        "QC七大手法",
+        "QC七大手法：一组对质量管理活动的数据进行客观分析的有力工具",
+        "QC",
+        "seven QC tools",
+        "QC tools"
+      ],
+      "short_use_case": "一组对质量管理活动的数据进行客观分析的有力工具"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "丰田生产方式：一套系统完整的生产管理方式",
+      "name": "丰田生产方式",
+      "description": "一套系统完整的生产管理方式",
+      "start_page": 1286,
+      "id": "mba-tool-067",
+      "order": 67,
+      "end_page": 1303,
+      "aliases": [
+        "丰田生产方式",
+        "丰田生产方式：一套系统完整的生产管理方式",
+        "Toyota production system",
+        "TPS"
+      ],
+      "short_use_case": "一套系统完整的生产管理方式"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "品管圈：广为认可的品质管理的运作机制",
+      "name": "品管圈",
+      "description": "广为认可的品质管理的运作机制",
+      "start_page": 1304,
+      "id": "mba-tool-068",
+      "order": 68,
+      "end_page": 1350,
+      "aliases": [
+        "品管圈",
+        "品管圈：广为认可的品质管理的运作机制",
+        "quality control circle",
+        "QCC"
+      ],
+      "short_use_case": "广为认可的品质管理的运作机制"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "为什么一为什么分析法：快速探求问题本质的分析技术",
+      "name": "为什么一为什么分析法",
+      "description": "快速探求问题本质的分析技术",
+      "start_page": 1351,
+      "id": "mba-tool-069",
+      "order": 69,
+      "end_page": 1368,
+      "aliases": [
+        "为什么一为什么分析法",
+        "为什么一为什么分析法：快速探求问题本质的分析技术",
+        "5 Whys",
+        "why-why analysis"
+      ],
+      "short_use_case": "快速探求问题本质的分析技术"
+    },
+    {
+      "category": "质量生产工具",
+      "category_order": 4,
+      "category_intent": "operations, quality, lean production, process improvement and root-cause work",
+      "title": "8D工作法：科学有效的实施纠正质量措施的工具",
+      "name": "8D工作法",
+      "description": "科学有效的实施纠正质量措施的工具",
+      "start_page": 1369,
+      "id": "mba-tool-070",
+      "order": 70,
+      "end_page": 1381,
+      "aliases": [
+        "8D工作法",
+        "8D工作法：科学有效的实施纠正质量措施的工具",
+        "8D"
+      ],
+      "short_use_case": "科学有效的实施纠正质量措施的工具"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "阿特曼Z-score模型：最著名的预测企业破产的方法",
+      "name": "阿特曼Z-score模型",
+      "description": "最著名的预测企业破产的方法",
+      "start_page": 1382,
+      "id": "mba-tool-071",
+      "order": 71,
+      "end_page": 1392,
+      "aliases": [
+        "阿特曼Z-score模型",
+        "阿特曼Z-score模型：最著名的预测企业破产的方法",
+        "阿特曼Zscore模型",
+        "Z-score",
+        "Altman Z-score"
+      ],
+      "short_use_case": "最著名的预测企业破产的方法"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "ABC成本法：企业控制成本的有力工具",
+      "name": "ABC成本法",
+      "description": "企业控制成本的有力工具",
+      "start_page": 1393,
+      "id": "mba-tool-072",
+      "order": 72,
+      "end_page": 1420,
+      "aliases": [
+        "ABC成本法",
+        "ABC成本法：企业控制成本的有力工具",
+        "ABC",
+        "ABC costing",
+        "activity based costing"
+      ],
+      "short_use_case": "企业控制成本的有力工具"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "杜邦分析法：企业业绩评价体系中最为有效的工具之一",
+      "name": "杜邦分析法",
+      "description": "企业业绩评价体系中最为有效的工具之一",
+      "start_page": 1421,
+      "id": "mba-tool-073",
+      "order": 73,
+      "end_page": 1437,
+      "aliases": [
+        "杜邦分析法",
+        "杜邦分析法：企业业绩评价体系中最为有效的工具之一",
+        "DuPont analysis"
+      ],
+      "short_use_case": "企业业绩评价体系中最为有效的工具之一"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "比率分析法：财务分析最基本的工具",
+      "name": "比率分析法",
+      "description": "财务分析最基本的工具",
+      "start_page": 1438,
+      "id": "mba-tool-074",
+      "order": 74,
+      "end_page": 1455,
+      "aliases": [
+        "比率分析法",
+        "比率分析法：财务分析最基本的工具",
+        "ratio analysis"
+      ],
+      "short_use_case": "财务分析最基本的工具"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "经济附加值：当今最热门的财务创意",
+      "name": "经济附加值",
+      "description": "当今最热门的财务创意",
+      "start_page": 1456,
+      "id": "mba-tool-075",
+      "order": 75,
+      "end_page": 1479,
+      "aliases": [
+        "经济附加值",
+        "经济附加值：当今最热门的财务创意",
+        "EVA",
+        "economic value added"
+      ],
+      "short_use_case": "当今最热门的财务创意"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "财务分析雷达图：企业经济效益综合分析工具",
+      "name": "财务分析雷达图",
+      "description": "企业经济效益综合分析工具",
+      "start_page": 1480,
+      "id": "mba-tool-076",
+      "order": 76,
+      "end_page": 1495,
+      "aliases": [
+        "财务分析雷达图",
+        "财务分析雷达图：企业经济效益综合分析工具",
+        "financial radar chart"
+      ],
+      "short_use_case": "企业经济效益综合分析工具"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "零基预算法：对企业的预算决策进行控制的有效工具",
+      "name": "零基预算法",
+      "description": "对企业的预算决策进行控制的有效工具",
+      "start_page": 1496,
+      "id": "mba-tool-077",
+      "order": 77,
+      "end_page": 1507,
+      "aliases": [
+        "零基预算法",
+        "零基预算法：对企业的预算决策进行控制的有效工具",
+        "zero based budgeting",
+        "ZBB"
+      ],
+      "short_use_case": "对企业的预算决策进行控制的有效工具"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "净现值法：企业投资决策中最基本、最常用的一种方法",
+      "name": "净现值法",
+      "description": "企业投资决策中最基本、最常用的一种方法",
+      "start_page": 1508,
+      "id": "mba-tool-078",
+      "order": 78,
+      "end_page": 1520,
+      "aliases": [
+        "净现值法",
+        "净现值法：企业投资决策中最基本、最常用的一种方法",
+        "NPV",
+        "net present value"
+      ],
+      "short_use_case": "企业投资决策中最基本、最常用的一种方法"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "沃尔评分法：对企业财务信用能力综合评价的方法",
+      "name": "沃尔评分法",
+      "description": "对企业财务信用能力综合评价的方法",
+      "start_page": 1521,
+      "id": "mba-tool-079",
+      "order": 79,
+      "end_page": 1531,
+      "aliases": [
+        "沃尔评分法",
+        "沃尔评分法：对企业财务信用能力综合评价的方法",
+        "Wall scoring method"
+      ],
+      "short_use_case": "对企业财务信用能力综合评价的方法"
+    },
+    {
+      "category": "财务管理工具",
+      "category_order": 5,
+      "category_intent": "profitability, cost, budgeting, investment decisions and financial health",
+      "title": "本量利分析：实施目标成本管理的一个重要工具",
+      "name": "本量利分析",
+      "description": "实施目标成本管理的一个重要工具",
+      "start_page": 1532,
+      "id": "mba-tool-080",
+      "order": 80,
+      "end_page": 1553,
+      "aliases": [
+        "本量利分析",
+        "本量利分析：实施目标成本管理的一个重要工具",
+        "CVP analysis",
+        "cost volume profit"
+      ],
+      "short_use_case": "实施目标成本管理的一个重要工具"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "SCOR模型：第一个标准的供应链流程参考模型，供应链一体化的得力工具",
+      "name": "SCOR模型",
+      "description": "第一个标准的供应链流程参考模型，供应链一体化的得力工具",
+      "start_page": 1554,
+      "id": "mba-tool-081",
+      "order": 81,
+      "end_page": 1575,
+      "aliases": [
+        "SCOR模型",
+        "SCOR模型：第一个标准的供应链流程参考模型，供应链一体化的得力工具",
+        "SCOR",
+        "supply chain operations reference"
+      ],
+      "short_use_case": "第一个标准的供应链流程参考模型，供应链一体化的得力工具"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "ECR：一种新型的供应链管理策略",
+      "name": "ECR",
+      "description": "一种新型的供应链管理策略",
+      "start_page": 1576,
+      "id": "mba-tool-082",
+      "order": 82,
+      "end_page": 1597,
+      "aliases": [
+        "ECR",
+        "ECR：一种新型的供应链管理策略",
+        "efficient consumer response"
+      ],
+      "short_use_case": "一种新型的供应链管理策略"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "快速反应策略：企业实现供应链竞争优势的有效管理工具",
+      "name": "快速反应策略",
+      "description": "企业实现供应链竞争优势的有效管理工具",
+      "start_page": 1598,
+      "id": "mba-tool-083",
+      "order": 83,
+      "end_page": 1609,
+      "aliases": [
+        "快速反应策略",
+        "快速反应策略：企业实现供应链竞争优势的有效管理工具",
+        "quick response",
+        "QR strategy"
+      ],
+      "short_use_case": "企业实现供应链竞争优势的有效管理工具"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "绿色供应链管理：可持续发展的供应链管理模式",
+      "name": "绿色供应链管理",
+      "description": "可持续发展的供应链管理模式",
+      "start_page": 1610,
+      "id": "mba-tool-084",
+      "order": 84,
+      "end_page": 1627,
+      "aliases": [
+        "绿色供应链管理",
+        "绿色供应链管理：可持续发展的供应链管理模式",
+        "green supply chain"
+      ],
+      "short_use_case": "可持续发展的供应链管理模式"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "责任矩阵：项目计划十分重要的工具",
+      "name": "责任矩阵",
+      "description": "项目计划十分重要的工具",
+      "start_page": 1628,
+      "id": "mba-tool-085",
+      "order": 85,
+      "end_page": 1634,
+      "aliases": [
+        "责任矩阵",
+        "责任矩阵：项目计划十分重要的工具",
+        "responsibility assignment matrix",
+        "RACI"
+      ],
+      "short_use_case": "项目计划十分重要的工具"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "关键路径法：项目管理中应用最为广泛的方法之一",
+      "name": "关键路径法",
+      "description": "项目管理中应用最为广泛的方法之一",
+      "start_page": 1635,
+      "id": "mba-tool-086",
+      "order": 86,
+      "end_page": 1650,
+      "aliases": [
+        "关键路径法",
+        "关键路径法：项目管理中应用最为广泛的方法之一",
+        "critical path method",
+        "CPM schedule"
+      ],
+      "short_use_case": "项目管理中应用最为广泛的方法之一"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "逻辑框架法：项目质量评价的综合评价方法",
+      "name": "逻辑框架法",
+      "description": "项目质量评价的综合评价方法",
+      "start_page": 1651,
+      "id": "mba-tool-087",
+      "order": 87,
+      "end_page": 1674,
+      "aliases": [
+        "逻辑框架法",
+        "逻辑框架法：项目质量评价的综合评价方法",
+        "logical framework",
+        "logframe"
+      ],
+      "short_use_case": "项目质量评价的综合评价方法"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "PERT网络分析法：有效的项目进度管理工具",
+      "name": "PERT网络分析法",
+      "description": "有效的项目进度管理工具",
+      "start_page": 1675,
+      "id": "mba-tool-088",
+      "order": 88,
+      "end_page": 1687,
+      "aliases": [
+        "PERT网络分析法",
+        "PERT网络分析法：有效的项目进度管理工具",
+        "PERT"
+      ],
+      "short_use_case": "有效的项目进度管理工具"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "VMI模型：国际前沿的供应链库存管理模式",
+      "name": "VMI模型",
+      "description": "国际前沿的供应链库存管理模式",
+      "start_page": 1688,
+      "id": "mba-tool-089",
+      "order": 89,
+      "end_page": 1709,
+      "aliases": [
+        "VMI模型",
+        "VMI模型：国际前沿的供应链库存管理模式",
+        "VMI",
+        "vendor managed inventory"
+      ],
+      "short_use_case": "国际前沿的供应链库存管理模式"
+    },
+    {
+      "category": "项目物流工具",
+      "category_order": 6,
+      "category_intent": "project planning, supply chain, logistics, scheduling and delivery governance",
+      "title": "工作分解结构：项目管理众多工具中最有价值的工具之一",
+      "name": "工作分解结构",
+      "description": "项目管理众多工具中最有价值的工具之一",
+      "start_page": 1710,
+      "id": "mba-tool-090",
+      "order": 90,
+      "end_page": 1727,
+      "aliases": [
+        "工作分解结构",
+        "工作分解结构：项目管理众多工具中最有价值的工具之一",
+        "WBS",
+        "work breakdown structure"
+      ],
+      "short_use_case": "项目管理众多工具中最有价值的工具之一"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "德尔菲法：一种高效重要的判断预测工具",
+      "name": "德尔菲法",
+      "description": "一种高效重要的判断预测工具",
+      "start_page": 1728,
+      "id": "mba-tool-091",
+      "order": 91,
+      "end_page": 1743,
+      "aliases": [
+        "德尔菲法",
+        "德尔菲法：一种高效重要的判断预测工具",
+        "Delphi method"
+      ],
+      "short_use_case": "一种高效重要的判断预测工具"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "六顶思考帽：有效实用的决策与沟通工具",
+      "name": "六顶思考帽",
+      "description": "有效实用的决策与沟通工具",
+      "start_page": 1744,
+      "id": "mba-tool-092",
+      "order": 92,
+      "end_page": 1765,
+      "aliases": [
+        "六顶思考帽",
+        "六顶思考帽：有效实用的决策与沟通工具",
+        "six thinking hats"
+      ],
+      "short_use_case": "有效实用的决策与沟通工具"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "KT决策法：最负盛名的决策模型",
+      "name": "KT决策法",
+      "description": "最负盛名的决策模型",
+      "start_page": 1766,
+      "id": "mba-tool-093",
+      "order": 93,
+      "end_page": 1775,
+      "aliases": [
+        "KT决策法",
+        "KT决策法：最负盛名的决策模型",
+        "KT",
+        "Kepner Tregoe",
+        "KT decision analysis"
+      ],
+      "short_use_case": "最负盛名的决策模型"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "头脑风暴法：激发团队创新的有效决策工具",
+      "name": "头脑风暴法",
+      "description": "激发团队创新的有效决策工具",
+      "start_page": 1776,
+      "id": "mba-tool-094",
+      "order": 94,
+      "end_page": 1799,
+      "aliases": [
+        "头脑风暴法",
+        "头脑风暴法：激发团队创新的有效决策工具",
+        "brainstorming"
+      ],
+      "short_use_case": "激发团队创新的有效决策工具"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "垃圾桶模型：一种企业内部的决策制定模式",
+      "name": "垃圾桶模型",
+      "description": "一种企业内部的决策制定模式",
+      "start_page": 1800,
+      "id": "mba-tool-095",
+      "order": 95,
+      "end_page": 1810,
+      "aliases": [
+        "垃圾桶模型",
+        "垃圾桶模型：一种企业内部的决策制定模式",
+        "garbage can model"
+      ],
+      "short_use_case": "一种企业内部的决策制定模式"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "5W2H分析法：一种调查研究和思考问题的有效办法",
+      "name": "5W2H分析法",
+      "description": "一种调查研究和思考问题的有效办法",
+      "start_page": 1811,
+      "id": "mba-tool-096",
+      "order": 96,
+      "end_page": 1821,
+      "aliases": [
+        "5W2H分析法",
+        "5W2H分析法：一种调查研究和思考问题的有效办法",
+        "5W2H"
+      ],
+      "short_use_case": "一种调查研究和思考问题的有效办法"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "决策树分析法：现代管理决策者常用的有效工具",
+      "name": "决策树分析法",
+      "description": "现代管理决策者常用的有效工具",
+      "start_page": 1822,
+      "id": "mba-tool-097",
+      "order": 97,
+      "end_page": 1836,
+      "aliases": [
+        "决策树分析法",
+        "决策树分析法：现代管理决策者常用的有效工具",
+        "decision tree"
+      ],
+      "short_use_case": "现代管理决策者常用的有效工具"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "综摄法：开发潜在创造力的一种创新方法",
+      "name": "综摄法",
+      "description": "开发潜在创造力的一种创新方法",
+      "start_page": 1837,
+      "id": "mba-tool-098",
+      "order": 98,
+      "end_page": 1845,
+      "aliases": [
+        "综摄法",
+        "综摄法：开发潜在创造力的一种创新方法",
+        "synectics"
+      ],
+      "short_use_case": "开发潜在创造力的一种创新方法"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "戈登法：适用自由联想的技术创新技法",
+      "name": "戈登法",
+      "description": "适用自由联想的技术创新技法",
+      "start_page": 1846,
+      "id": "mba-tool-099",
+      "order": 99,
+      "end_page": 1851,
+      "aliases": [
+        "戈登法",
+        "戈登法：适用自由联想的技术创新技法",
+        "Gordon method"
+      ],
+      "short_use_case": "适用自由联想的技术创新技法"
+    },
+    {
+      "category": "决策思维工具",
+      "category_order": 7,
+      "category_intent": "judgment, group decision-making, creativity, problem framing and option selection",
+      "title": "奥斯本检核表法：创造技法之母，最著名、最典型的检核提问型创新法",
+      "name": "奥斯本检核表法",
+      "description": "创造技法之母，最著名、最典型的检核提问型创新法",
+      "start_page": 1852,
+      "id": "mba-tool-100",
+      "order": 100,
+      "end_page": 1862,
+      "aliases": [
+        "奥斯本检核表法",
+        "奥斯本检核表法：创造技法之母，最著名、最典型的检核提问型创新法",
+        "Osborn checklist",
+        "SCAMPER-style checklist"
+      ],
+      "short_use_case": "创造技法之母，最著名、最典型的检核提问型创新法"
+    }
+  ]
+}

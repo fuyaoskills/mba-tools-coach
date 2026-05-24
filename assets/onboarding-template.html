@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MBA 工具教练 上手指南</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #667085;
+      --line: #d8dee8;
+      --paper: #f7f9fb;
+      --surface: #ffffff;
+      --accent: #0f766e;
+      --accent-soft: #ecfdf5;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Inter", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      letter-spacing: 0;
+      line-height: 1.65;
+    }
+
+    .shell {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 42px 0 56px;
+    }
+
+    header {
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 18px 45px rgba(16, 24, 40, 0.07);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 860px;
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 780px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    main {
+      display: grid;
+      gap: 20px;
+      margin-top: 22px;
+    }
+
+    section {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .paths {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .path {
+      min-height: 190px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fcfcfd;
+    }
+
+    .path strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    .path code, .prompt code {
+      display: block;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #111827;
+      color: #f9fafb;
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 13px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .domains {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      padding: 0;
+      margin: 16px 0 0;
+      list-style: none;
+    }
+
+    .domains li {
+      min-height: 58px;
+      display: grid;
+      place-items: center;
+      padding: 10px;
+      border: 1px solid rgba(15, 118, 110, 0.2);
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: #134e4a;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .prompt {
+      margin-top: 14px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .compact-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .compact-list li { margin: 8px 0; }
+
+    footer {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .paths, .domains { grid-template-columns: 1fr; }
+      .shell { width: min(100% - 20px, 1080px); padding-top: 18px; }
+      header, section { padding: 20px; }
+      h1 { font-size: 32px; }
+      .lead { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <p class="eyebrow">MBA 工具教练</p>
+      <h1>把模糊的经营问题，变成一页能行动的分析报告。</h1>
+      <p class="lead">你不需要先知道该用哪一个 MBA 工具。直接描述目标、行业、约束和手头数据，我会选择最合适的工具组合，并输出独立 HTML 报告。</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>三种开始方式</h2>
+        <div class="paths">
+          <div class="path">
+            <strong>诊断一个问题</strong>
+            适合战略、增长、组织、运营、财务或项目卡住时。
+            <code>用 $mba-tools-coach 帮我分析：我们 SaaS 产品续费率下降，应该从哪里下手？</code>
+          </div>
+          <div class="path">
+            <strong>选择一个工具</strong>
+            适合你已经知道工具名称，但想要结构化应用。
+            <code>用 $mba-tools-coach 基于 SWOT 分析我的跨境电商品牌。</code>
+          </div>
+          <div class="path">
+            <strong>把案例变成行动</strong>
+            适合有材料、会议纪要、财务数据或竞品信息时。
+            <code>用 $mba-tools-coach 把这段业务背景整理成 HTML 决策报告。</code>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>覆盖的管理场景</h2>
+        <ul class="domains">
+          <li>战略组织</li>
+          <li>营销服务</li>
+          <li>人力资源</li>
+          <li>质量生产</li>
+          <li>财务管理</li>
+          <li>项目物流</li>
+          <li>决策思维</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>最好一次告诉我这些信息</h2>
+        <ul class="compact-list">
+          <li>目标：你想增长、降本、定位、融资、改组织，还是做决策？</li>
+          <li>对象：公司、产品、部门、项目、团队或个人职业问题。</li>
+          <li>约束：时间、预算、资源、监管、竞争压力或组织阻力。</li>
+          <li>数据：已有数字、客户反馈、竞品资料、流程记录或财务口径。</li>
+        </ul>
+        <div class="prompt">
+          推荐提示词：
+          <code>用 $mba-tools-coach 作为我的 MBA 决策教练。背景是：{{业务背景}}。目标是：{{目标}}。限制是：{{约束}}。已有数据是：{{数据}}。请选择最合适的工具组合，并输出独立 HTML 报告。</code>
+        </div>
+      </section>
+    </main>
+
+    <footer>默认输出为 HTML；Markdown 只用于 agent 内部分析。</footer>
+  </div>
+</body>
+</html>

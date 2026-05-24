@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBA 工具教练"
+  short_description: "将商业问题转成可交付的 MBA 分析 HTML 报告与行动建议。"
+  default_prompt: "使用 $mba-tools-coach 来诊断我的商业问题，并生成一份精炼的 HTML 行动报告。"

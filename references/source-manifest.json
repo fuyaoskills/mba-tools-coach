@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source_pdf": "assets/source.pdf",
+  "source_pdf_env_var": "MBA_TOOLS_PDF",
+  "relative_pdf_candidates": [
+    "assets/source.pdf",
+    "assets/mba-tools-source.pdf",
+    "references/source.pdf"
+  ],
+  "filename_patterns": [
+    "最全的理论工具*.pdf",
+    "*100个工具*.pdf",
+    "mba-tools-source.pdf",
+    "source.pdf"
+  ],
+  "expected_file_size_bytes": 24354897,
+  "expected_page_count": 1862,
+  "required_for": [
+    "extract_tool.py --tool",
+    "extract_tool.py --category --list does not require PDF"
+  ],
+  "note": "The source PDF is bundled at assets/source.pdf. Pass --pdf or set MBA_TOOLS_PDF to override it."
+}
